@@ -6,5 +6,5 @@ else
   dir=$1;
 fi
 
-echo "10 largest directories of all time:"
-du -sh $dir/* | sort -nr | head -n 10
+echo "5 largest directories of all time:"
+du -sh $dir/* | sort -nr | head -n 5
